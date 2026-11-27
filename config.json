@@ -1,0 +1,16 @@
+{
+  "template": "CPSC SF 1449 rev 03/2005, observed scan geometry; review required",
+  "page": 1,
+  "render_dpi": 150,
+  "aspect_ratio": 0.7654,
+  "aspect_tolerance": 0.015,
+  "date_format": "%m/%d/%Y",
+  "decimal_separator": ".",
+  "group_separator": ",",
+  "fields": {
+    "document_ref": {"meaning": "Contract number, block 2", "region": [0.055,0.075,0.255,0.102]},
+    "issue_date": {"meaning": "Award/effective date, block 3; not solicitation issue date", "region": [0.33,0.085,0.43,0.102]},
+    "category_code": {"meaning": "Issuing office code, block 9; not a product category", "region": [0.4,0.13,0.48,0.15]},
+    "amount": {"meaning": "Total award amount in USD, block 26", "region": [0.71,0.745,0.83,0.765]}
+  }
+}
